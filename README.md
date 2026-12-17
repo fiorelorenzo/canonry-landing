@@ -1,5 +1,10 @@
 # canonry-landing
 
+> **Archived.** The landing now lives in the Canonry monorepo, under
+> [`apps/landing`](https://github.com/fiorelorenzo/canonry/tree/main/apps/landing), and
+> is released to `canonry.io` from its own `landing-v*` tags. Nothing here is deployed
+> any more; open issues and changes against the monorepo.
+
 Marketing landing page for [Canonry](https://github.com/fiorelorenzo/canonry),
 served at `canonry.io`.
 
